@@ -70,3 +70,13 @@ backend/       FastAPI, voice loop, local model, memory, and actions
 dashboard/     React live-event dashboard
 app/           Electron desktop shell
 ```
+
+## Project scope and engineering notes
+
+> **Project focus:** Local desktop voice-assistant prototype integrating speech recognition, local model actions and a dashboard.
+
+This is a desktop/local-service project rather than a static website. Document OS and model prerequisites; test microphone permissions and graceful service shutdown.
+
+### Verification status
+
+Build, automated tests, accessibility, responsive behaviour, deployment availability and Lighthouse metrics must be recorded from an actual run. No score or live availability is asserted until measured.
