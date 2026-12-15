@@ -1,5 +1,7 @@
 # Echo
 
+![Echo CI](https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml/badge.svg?branch=main)
+
 Echo is a local-first desktop voice assistant prototype. It combines wake-word listening, speech transcription, an Ollama-powered response/action loop, simple remembered preferences, and a live React dashboard for assistant events.
 
 ## Current capabilities
@@ -57,6 +59,18 @@ cd dashboard && npm start
 
 The Electron shell can be started with `cd app && npm start` after the services and dashboard are running.
 
+## Quality checks
+
+Run the same checks used by GitHub Actions before opening a pull request:
+
+```bash
+python -m compileall -q backend
+cd dashboard && CI=true npm test -- --watchAll=false && npm run build
+cd ../app && node --check main.js
+```
+
+The CI workflow checks backend Python syntax, dashboard tests and production compilation, and Electron entry-point syntax. It deliberately avoids downloading local speech models or requiring a microphone in CI.
+
 ## Privacy and safety
 
 Speech recognition and the Ollama model run locally. The assistant can open apps and web searches based on model output, so review actions before using this prototype around sensitive work. Its memory file may contain personal facts or preferences; it is intentionally excluded from version control. Do not commit logs, recordings, local model files, or environment directories.
@@ -64,6 +78,10 @@ Speech recognition and the Ollama model run locally. The assistant can open apps
 The current prototype is configured for macOS and Windows speech output. It is not a continuously available hosted service; its microphone and local model dependencies require a desktop machine.
 
 ## Project structure
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development checks and [SECURITY.md](SECURITY.md) for responsible vulnerability reporting.
+
+
 
 ```text
 backend/       FastAPI, voice loop, local model, memory, and actions

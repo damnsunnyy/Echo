@@ -61,7 +61,9 @@ function App() {
   }, []);
 
   useEffect(() => {
-    logEndRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    if (typeof logEndRef.current?.scrollIntoView === "function") {
+      logEndRef.current.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
   }, [events]);
 
   const stateLabel = {
