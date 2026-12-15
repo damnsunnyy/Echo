@@ -24,7 +24,7 @@ jobs:
           node-version: 22
           cache: npm
           cache-dependency-path: dashboard/package-lock.json
-      - run: npm ci --prefix dashboard
+      - run: npm install --prefix dashboard
       - name: Run dashboard tests
         run: npm test --prefix dashboard -- --watchAll=false
         env:
