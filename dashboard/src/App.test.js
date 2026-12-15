@@ -32,7 +32,7 @@ test("updates connection and assistant state from WebSocket events", () => {
   expect(screen.getByRole("heading", { name: "Listening" })).toBeInTheDocument();
   expect(screen.getByText("Listening for wake word")).toBeInTheDocument();
   act(() => socket.onmessage({ data: "Error: microphone unavailable" }));
-  expect(screen.getByText("Needs attention")).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "Needs attention" })).toBeInTheDocument();
 });
 
 test("closes the WebSocket when the console unmounts", () => {
