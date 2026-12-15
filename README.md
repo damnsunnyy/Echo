@@ -1,5 +1,7 @@
 # Echo
 
+[![Echo quality](https://github.com/damnsunnyy/Echo/actions/workflows/quality.yml/badge.svg)](https://github.com/damnsunnyy/Echo/actions/workflows/quality.yml) [![Stars](https://img.shields.io/github/stars/damnsunnyy/Echo?style=flat-square)](https://github.com/damnsunnyy/Echo/stargazers) [![Issues](https://img.shields.io/github/issues/damnsunnyy/Echo?style=flat-square)](https://github.com/damnsunnyy/Echo/issues) [![Last commit](https://img.shields.io/github/last-commit/damnsunnyy/Echo?style=flat-square)](https://github.com/damnsunnyy/Echo/commits/main)
+
 Echo is a local-first desktop voice assistant prototype. It combines wake-word listening, speech transcription, an Ollama-powered response/action loop, simple remembered preferences, and a live React dashboard for assistant events.
 
 ## Current capabilities
@@ -62,6 +64,10 @@ The Electron shell can be started with `cd app && npm start` after the services 
 Speech recognition and the Ollama model run locally. The assistant can open apps and web searches based on model output, so review actions before using this prototype around sensitive work. Its memory file may contain personal facts or preferences; it is intentionally excluded from version control. Do not commit logs, recordings, local model files, or environment directories.
 
 The current prototype is configured for macOS and Windows speech output. It is not a continuously available hosted service; its microphone and local model dependencies require a desktop machine.
+
+## Project maintenance
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development checks and pull-request expectations, and [SECURITY.md](SECURITY.md) for responsible vulnerability reporting.
 
 ## Project structure
 
