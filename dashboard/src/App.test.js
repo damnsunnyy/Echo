@@ -29,7 +29,7 @@ test("updates connection and assistant state from WebSocket events", () => {
   act(() => socket.onopen());
   expect(screen.getByText("SERVICE CONNECTED")).toBeInTheDocument();
   act(() => socket.onmessage({ data: "Listening for wake word" }));
-  expect(screen.getByText("Listening")).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "Listening" })).toBeInTheDocument();
   expect(screen.getByText("Listening for wake word")).toBeInTheDocument();
   act(() => socket.onmessage({ data: "Error: microphone unavailable" }));
   expect(screen.getByText("Needs attention")).toBeInTheDocument();
