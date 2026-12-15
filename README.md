@@ -1,5 +1,7 @@
 # Echo
 
+[![CI](https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml) [![Stars](https://img.shields.io/github/stars/damnsunnyy/Echo?style=flat-square)](https://github.com/damnsunnyy/Echo/stargazers) [![Issues](https://img.shields.io/github/issues/damnsunnyy/Echo?style=flat-square)](https://github.com/damnsunnyy/Echo/issues) [![Last commit](https://img.shields.io/github/last-commit/damnsunnyy/Echo?style=flat-square)](https://github.com/damnsunnyy/Echo/commits/main)
+
 ![Echo CI](https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml/badge.svg?branch=main)
 
 Echo is a local-first desktop voice assistant prototype. It combines wake-word listening, speech transcription, an Ollama-powered response/action loop, simple remembered preferences, and a live React dashboard for assistant events.
