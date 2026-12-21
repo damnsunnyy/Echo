@@ -25,7 +25,7 @@ python -m model_fabric "Explain database indexing" --models mistral,llama3.2 --s
 Run the tests:
 
 ```bash
-python -m unittest discover -s tests -v
+python -m unittest discover -s model_fabric/tests -v
 ```
 
 ## Strategies
