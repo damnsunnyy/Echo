@@ -90,3 +90,11 @@ backend/       FastAPI, voice loop, local model, memory, and actions
 dashboard/     React live-event dashboard
 app/           Electron desktop shell
 ```
+
+## ModelFabric — local multi-model ensemble
+
+This repository also includes **ModelFabric**, a self-contained Python subproject for orchestrating multiple local Ollama models. It supports parallel fan-out, fastest-response selection, side-by-side comparison, and optional judge-model synthesis. It uses only the Python standard library and local Ollama HTTP API.
+
+See [ModelFabric setup and architecture](model-fabric/README.md). Run it from the repository root with `python -m model_fabric --list`, then `python -m model_fabric "your prompt" --models mistral,llama3.2 --strategy synthesize --judge mistral`.
+
+ModelFabric performs inference-time orchestration, not model-weight merging. Parallel calls can increase answer breadth but compete for local compute resources; use the `fastest` strategy for minimum time-to-first-response.
